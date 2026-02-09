@@ -1,0 +1,7 @@
+
+08-12-2021 : 15.0.0.1 : Improve Payslip smart Button View.
+
+15.0.0.2 : Change compute sheet method
+
+Version: 15.0.0.3 | Date: Jan 13, 2026
+- [IMP] added new rules for input lines and calculated in salary computation.
